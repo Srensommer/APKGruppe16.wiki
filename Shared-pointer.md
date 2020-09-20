@@ -20,7 +20,6 @@ Hovedsageligt har vi gjort det fordi vi kan 👍
 Vi synes bool() operator overloaden er ret sej og nødvendig, da en bruger i sidste ende nok ville forvente at kunne gøre noget som:
 
 `SharedPtr<TestClass> sharedPtrTest(a);
-
 if (bool(a))
 {//Gør noget der har som forudsætning at a faktisk pejer på noget}`
 
