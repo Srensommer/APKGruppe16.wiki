@@ -41,5 +41,7 @@ Dette er ikke blevet gennemtestet, så det er muligt der er mangler.
 ## Exercise 4
 
 Der går nogle ting i stykker ved at flytte SharedPtr i sit eget namespace, da compileren nu ikke kan finde navnene op funktionerne og klasserne vi kalder. Det kan den hvis vi laver ændrer SharedPtr constructor kaldet til at være qualified. Dette gøres vha. ::. 
+
 `sharedPointerNamespace::SharedPtr<TestClass> sharedPtrTest(a);`
+
 Det er derimod ikke nødvendigt at bruge qualified navne, til at lave f.eks. sharedPtrTest == sharedPtrTest, da compileren ved at disse er af typen sharedPointerNamespace::SharedPtr<>, og derfor ikke har brug for qualifieren igen.
