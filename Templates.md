@@ -58,5 +58,6 @@ Quiz tid!
 
 3. auto bliver her brugt til at skrive et range based for-loop, uden at skulle skrive en lang og træls type.
 
-4.  
+4.  ?
+
 Exercise 3 blev vi ikke helt færdige med  :)
