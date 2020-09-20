@@ -11,7 +11,7 @@ Hvis vi tillod implicit conversion, kunne vi komme ud i situationer, hvor compil
 
 Vi har implementeret følgende overloads:
  * = operatoren
- * > * operatoren
+ * \* operatoren
  * -> operatoren
  * == operatoren
  * bool() operatoren
