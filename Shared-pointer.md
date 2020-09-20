@@ -10,17 +10,17 @@ Dette betyder at vi ikke tillader implicit conversion.
 Hvis vi tillod implicit conversion, kunne vi komme ud i situationer, hvor compileren konverterer og bruger en anden constructor end vi egentligt ønskede.
 
 Vi har implementeret følgende overloads:
- = operatoren
- * operatoren
- -> operatoren
- == operatoren
- bool() operatoren
+ * = operatoren
+ * * operatoren
+ * -> operatoren
+ * == operatoren
+ * bool() operatoren
 
 Hovedsageligt har vi gjort det fordi vi kan 👍 
 Vi synes bool() operator overloaden er ret sej og nødvendig, da en bruger i sidste ende nok ville forvente at kunne gøre noget som:
-SharedPtr<TestClass> sharedPtrTest(a);
+`SharedPtr<TestClass> sharedPtrTest(a);
 if (bool(a))
-{//Gør noget der har som forudsætning at a faktisk pejer på noget}
+{//Gør noget der har som forudsætning at a faktisk pejer på noget}`
 
 På samme måde synes vi equals operatoren var nødvendig, da brugeren forventer at kunne sammenligne to shared pointers.
 
